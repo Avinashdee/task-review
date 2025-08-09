@@ -1,0 +1,27 @@
+MQTT Dash App 
+
+1. Broker Information
+   Host: 103.227.96.199
+   Port: 1883
+   Client ID: esp32_android
+   Protocol: MQTT TCP
+   Username: (leave blank if not set)
+   Password: (leave blank if not set)
+
+2. Connection Name
+   ESP32 MQTT Broker
+
+3. Topics Used
+   Publish Topic: /esp32/input
+   Subscribe Topic: /esp32/output
+
+4. Widgets in MQTT Dash
+   - Button widget: sends ON/OFF to /esp32/input
+   - Text widget: displays messages from /esp32/output
+
+5. Test Command (from PC, optional)
+   mosquitto_pub -h 103.227.96.199 -p 1883 -t "/esp32/input" -m "test message"
+
+6. Notes
+   - Make sure ESP32 is powered and connected to WiFi.
+   - Ensure broker is running before connecting MQTT Dash.
